@@ -1,0 +1,116 @@
+body{
+    background-image: url("../images/bgi.webp");
+    background-size: cover;
+}
+
+
+header{
+    background-color: black;
+}
+
+#logo{
+    margin-left: 10%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.navigation{
+    float:right;
+    margin-top: 30px;
+    margin-right: 15px;
+}
+
+.navigation a{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    border:1px solid white;
+    color:white;
+    padding:10px;
+    margin:8px;
+}
+
+.navigation a:hover{
+    background-color: teal;
+    color:black;
+}
+
+.side{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:white;
+    margin:100px;
+    width:50%;
+    float:left;
+}
+
+.side h3{
+    margin-bottom: 15px;
+}
+
+.side li{
+    list-style-type: disc;
+    padding:10px;
+}
+
+/* form styling */
+
+.mylogin{
+    border: 1px solid red;
+    float:right;
+    margin-top:30px;
+    margin-right:20px;
+    background-color: white;
+    padding:30px;
+    height: 20em;
+    width:20%;
+}
+
+.mylogin h2{
+    text-align:center;
+}
+
+
+#login{
+    background-color: dodgerblue;
+    color:white;
+    width:100%;
+    height:2.5em;
+
+}
+
+.container{
+    margin-top:550px;
+    margin-left: 60px;
+}
+
+.p-block{
+    border: 1px solid white;
+    padding:2%;
+    width:20%;
+    float:left;
+    height:14em;
+    background-color: white;
+    margin-left:6px;
+
+}
+
+.p-block a{
+    text-decoration: none;
+    color:red;
+}
+
+.p-block h4{
+    text-align:center;
+}
+
+.p-block p{
+    text-align:justify;
+}
+
+#footer{
+    background-color: black;
+    color:white;
+    text-align: center;
+    margin-top:60%;
+    padding:10px;
+    
+}
